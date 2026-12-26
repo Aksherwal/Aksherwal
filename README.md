@@ -3,23 +3,21 @@
   <img src="assets/header-light.svg" alt="Aakash Kumar. I build long-term memory for AI agents." width="100%">
 </picture>
 
-I'm a Member of Technical Staff at [AmpUp](https://www.ampup.ai) in Bengaluru, working across agents, backend, web and infrastructure.
+I'm a Member of Technical Staff at [AmpUp](https://www.ampup.ai) in Bengaluru and a final-year computer science student at Sitare University. Since May 2025, I've had 500+ pull requests merged and done 250+ reviews across AmpUp's products.
 
 ### What I'm building
 
-**[AmpUp Memory](https://github.com/A79-ai/ampup-memory)** is open-source long-term memory for AI agents. Claude Code, Codex and Cursor share it, and it learns from past runs what to do next time. Some of my recent work:
+**[AmpUp Memory](https://github.com/A79-ai/ampup-memory)** is an open-source memory that Claude Code, Codex and Cursor share, so what one agent learns helps the next. Some of my recent work:
 
-- **Forgetting that holds:** a note you forget is no longer copied into new session records ([#580](https://github.com/A79-ai/ampup-memory/pull/580), [#630](https://github.com/A79-ai/ampup-memory/pull/630))
-- **Memory from the first turn:** Codex and Cursor get their session and what memory recalls as they start ([#224](https://github.com/A79-ai/ampup-memory/pull/224), [#293](https://github.com/A79-ai/ampup-memory/pull/293))
-- **Estimates you can trust:** indexing says up front what it will really send ([#577](https://github.com/A79-ai/ampup-memory/pull/577))
+- **Forgetting that holds:** when you forget a saved note, its text is no longer copied into new session records ([#630](https://github.com/A79-ai/ampup-memory/pull/630))
+- **Memory from the first turn:** Codex and Cursor now get relevant memories as a session starts. Codex used to miss them on its first turn, and Cursor never got them ([#224](https://github.com/A79-ai/ampup-memory/pull/224), [#293](https://github.com/A79-ai/ampup-memory/pull/293))
+- **Estimates you can trust:** when you index past sessions, the estimate no longer counts ones already sent ([#577](https://github.com/A79-ai/ampup-memory/pull/577))
 
-**[AmpUp](https://www.ampup.ai)** helps teams learn from their own conversations. I've worked on it since May 2025, including AI roleplay practice, meeting analysis and the agents behind them.
-
-Across the two: 500+ merged pull requests and 250+ reviews.
+**[AmpUp](https://www.ampup.ai)** helps teams learn from their own conversations. I've worked on AI roleplay practice, meeting analysis and the agents behind them.
 
 ### What I work with
 
-TypeScript, React, Python, FastAPI, PostgreSQL, Rust, Docker, Kubernetes, MCP, and LLM agents and their evals.
+Rust, TypeScript, Python, React, PostgreSQL, and LLM agents and their evals.
 
 ### Build with me
 
@@ -27,7 +25,6 @@ AmpUp Memory has [good first issues](https://github.com/A79-ai/ampup-memory/issu
 
 ### Also
 
-- Final-year computer science student at Sitare University
-- Took part in the 2021 Khagolshala Asteroid Search Campaign, where 16 students detected nine new asteroids
+Took part in the 2021 Khagolshala Asteroid Search Campaign, where 16 students detected nine new asteroids.
 
 [LinkedIn](https://www.linkedin.com/in/aksherwal) · [Email](mailto:aksherwal110@gmail.com)
