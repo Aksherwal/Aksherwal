@@ -1,65 +1,33 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Aakash Kumar. I build long-term memory for AI agents." width="100%">
+</picture>
 
-# Hi there! I'm Aakash Kumar 👋
+I'm a Member of Technical Staff at [AmpUp](https://www.ampup.ai) in Bengaluru, working across agents, backend, web and infrastructure.
 
-🎓 Computer Science Student @ Sitare University (in association with SRMU, Lucknow)  
-🚀 AI/ML Enthusiast | Data Science Explorer  
+### What I'm building
 
-## 🚀 About Me  
-I'm a passionate Computer Science student with a keen interest in Artificial Intelligence, Machine Learning, and Web Development. Currently exploring various technologies and always eager to learn something new!  
+**[AmpUp Memory](https://github.com/A79-ai/ampup-memory)** is open-source long-term memory for AI agents. Claude Code, Codex and Cursor share it, and it learns from past runs what to do next time. Some of my recent work:
 
-## 💻 Tech Stack  
+- **Forgetting that holds:** a note you forget is no longer copied into new session records ([#580](https://github.com/A79-ai/ampup-memory/pull/580), [#630](https://github.com/A79-ai/ampup-memory/pull/630))
+- **Memory from the first turn:** Codex and Cursor get their session and what memory recalls as they start ([#224](https://github.com/A79-ai/ampup-memory/pull/224), [#293](https://github.com/A79-ai/ampup-memory/pull/293))
+- **Estimates you can trust:** indexing says up front what it will really send ([#577](https://github.com/A79-ai/ampup-memory/pull/577))
 
-### Languages & Tools  
-<p>
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-</p>
+**[AmpUp](https://www.ampup.ai)** helps teams learn from their own conversations. I've worked on it since May 2025, including AI roleplay practice, meeting analysis and the agents behind them.
 
-### Python Libraries  
-<p>
-  <img src="https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/-scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/-NLTK-222222?style=flat" alt="NLTK" />
-  <img src="https://img.shields.io/badge/-Matplotlib-11557c?style=flat" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/-BeautifulSoup-43b02a?style=flat" alt="BeautifulSoup" />
-  <img src="https://img.shields.io/badge/-OpenCV-FF6F61?style=flat" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/-Regular%20Expressions-007396?style=flat" alt="Regular Expressions" />
-</p>
+Across the two: 500+ merged pull requests and 250+ reviews.
 
-### Core Skills  
-<p>
-  <img src="https://img.shields.io/badge/-DSA-FF6B6B?style=flat" alt="DSA" />
-  <img src="https://img.shields.io/badge/-OOP-47A248?style=flat" alt="OOP" />
-  <img src="https://img.shields.io/badge/-DBMS-4479A1?style=flat" alt="DBMS" />
-  <img src="https://img.shields.io/badge/-AI%2FML-FF9900?style=flat" alt="AI/ML" />
-</p>
+### What I work with
 
-### DevOps & Deployment
-<p>
-  <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/-CI%2FCD-007ACC?style=flat" alt="CI/CD" />
-</p>
+TypeScript, React, Python, FastAPI, PostgreSQL, Rust, Docker, Kubernetes, MCP, and LLM agents and their evals.
 
-### Version Control  
-<p>
-  <img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github" alt="GitHub" />
-</p>
+### Build with me
 
----  
-<div align="center">  
+AmpUp Memory has [good first issues](https://github.com/A79-ai/ampup-memory/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). Comment on one with a short plan, and I'll help you through it.
 
-📫 **Connect with me:**  
-[aksherwal110@gmail.com]
-</div>
+### Also
+
+- Final-year computer science student at Sitare University
+- Took part in the 2021 Khagolshala Asteroid Search Campaign, where 16 students detected nine new asteroids
+
+[LinkedIn](https://www.linkedin.com/in/aksherwal) · [Email](mailto:aksherwal110@gmail.com)
